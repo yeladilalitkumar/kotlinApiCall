@@ -53,6 +53,7 @@ class MainActivity : AppCompatActivity() {
 
             override fun onFailure(call: Call<List<MyDataItem>?>, t: Throwable) {
                 Log.e("MainActivity==>","onFailure: "+t.message)
+                Log.e("MianActvity===>","Git Testing");
             }
         })
     }
