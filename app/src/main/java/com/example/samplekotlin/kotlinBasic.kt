@@ -10,7 +10,7 @@ class kotlinBasic {
             var a = 10;
 
             var name = "lakhan"
-
+            var name = "harshada"
             println("Hello world $a")
           //  println("The sum of: ${add(5, 6,5)}")
 
